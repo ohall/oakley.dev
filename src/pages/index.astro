@@ -5,6 +5,7 @@ import leaddev2024 from "@/assets/leaddev2024.jpeg";
 import leaddev2025 from "@/assets/leaddev2025.jpeg";
 import leaddev2026 from "@/assets/leaddev2026.jpeg";
 import mainlineEp2 from "@/assets/mainline-ep2.jpeg";
+import vairixTerraforming from "@/assets/vairix-terraforming-enterprise.jpeg";
 
 // Define interface for Medium post data
 interface MediumPost {
@@ -69,38 +70,73 @@ function formatDate(dateStr: string): string {
 	<!-- Podcasts Section -->
 	<section aria-label="Podcast appearances" class="mb-24" id="podcasts">
 		<h2 class="section-title">Podcasts</h2>
-		<article class="group">
-			<a
-				href="https://www.youtube.com/watch?v=ZAHbaC5PcBc"
-				aria-label="Watch Mainline episode 2 on YouTube"
-				class="mb-5 block overflow-hidden rounded-lg border border-border/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
-				target="_blank"
-				rel="noopener noreferrer"
-			>
-				<Image
-					src={mainlineEp2}
-					alt="Mainline episode 2 featuring Oakley Hall"
-					class="h-auto w-full transition-transform duration-500 ease-out-quart group-hover:scale-[1.015]"
-					widths={[400, 800, 1200]}
-					sizes="(max-width: 768px) 100vw, 600px"
-					loading="lazy"
-				/>
-			</a>
-			<h3 class="mb-2 font-display text-lg font-medium leading-snug tracking-tight">
-				LeetCode Works for FAANG. It Fails Almost Everywhere Else.
-			</h3>
-			<p class="mb-3 font-mono text-xs text-text-subtle">
-				Mainline &middot; Episode 2 &middot; DevSignal
-			</p>
-			<a
-				href="https://www.youtube.com/watch?v=ZAHbaC5PcBc"
-				class="arrow-link"
-				target="_blank"
-				rel="noopener noreferrer"
-			>
-				Watch Mainline episode 2 on YouTube <span aria-hidden="true" class="arrow">→</span>
-			</a>
-		</article>
+		<div class="space-y-14">
+			<!-- VAIRIX -->
+			<article class="group">
+				<a
+					href="https://www.youtube.com/watch?v=TxmyyNy9iCc"
+					aria-label="Watch VAIRIX podcast on YouTube"
+					class="mb-5 block overflow-hidden rounded-lg border border-border/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+					target="_blank"
+					rel="noopener noreferrer"
+				>
+					<Image
+						src={vairixTerraforming}
+						alt="VAIRIX podcast with Oakley Hall: Terraforming the Enterprise for AI"
+						class="h-auto w-full transition-transform duration-500 ease-out-quart group-hover:scale-[1.015]"
+						widths={[400, 800, 1200]}
+						sizes="(max-width: 768px) 100vw, 600px"
+						loading="lazy"
+					/>
+				</a>
+				<h3 class="mb-2 font-display text-lg font-medium leading-snug tracking-tight">
+					Terraforming the Enterprise for AI
+				</h3>
+				<p class="mb-3 font-mono text-xs text-text-subtle">VAIRIX</p>
+				<a
+					href="https://www.youtube.com/watch?v=TxmyyNy9iCc"
+					class="arrow-link"
+					target="_blank"
+					rel="noopener noreferrer"
+				>
+					Watch VAIRIX podcast on YouTube <span aria-hidden="true" class="arrow">→</span>
+				</a>
+			</article>
+
+			<!-- Mainline -->
+			<article class="group">
+				<a
+					href="https://www.youtube.com/watch?v=ZAHbaC5PcBc"
+					aria-label="Watch Mainline episode 2 on YouTube"
+					class="mb-5 block overflow-hidden rounded-lg border border-border/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+					target="_blank"
+					rel="noopener noreferrer"
+				>
+					<Image
+						src={mainlineEp2}
+						alt="Mainline episode 2 featuring Oakley Hall"
+						class="h-auto w-full transition-transform duration-500 ease-out-quart group-hover:scale-[1.015]"
+						widths={[400, 800, 1200]}
+						sizes="(max-width: 768px) 100vw, 600px"
+						loading="lazy"
+					/>
+				</a>
+				<h3 class="mb-2 font-display text-lg font-medium leading-snug tracking-tight">
+					LeetCode Works for FAANG. It Fails Almost Everywhere Else.
+				</h3>
+				<p class="mb-3 font-mono text-xs text-text-subtle">
+					Mainline &middot; Episode 2 &middot; DevSignal
+				</p>
+				<a
+					href="https://www.youtube.com/watch?v=ZAHbaC5PcBc"
+					class="arrow-link"
+					target="_blank"
+					rel="noopener noreferrer"
+				>
+					Watch Mainline episode 2 on YouTube <span aria-hidden="true" class="arrow">→</span>
+				</a>
+			</article>
+		</div>
 	</section>
 
 	<!-- Live Events Section -->
